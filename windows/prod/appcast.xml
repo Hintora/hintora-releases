@@ -6,12 +6,12 @@
     <description>Hintora for Windows updates on the prod channel.</description>
     <language>en</language>
     <item>
-      <title>Hintora 0.5.14</title>
+      <title>Hintora 0.5.20</title>
       <description>Welcome to Hintora.</description>
-      <pubDate>Fri, 27 Nov 2026 03:19:19 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.5.14</sparkle:shortVersionString>
-      <enclosure url="https://github.com/Hintora/hintora-releases/releases/download/windows-prod-0.5.14/Hintora-Update-0.5.14-win-x64.exe" length="91783680" type="application/octet-stream" sparkle:os="windows" sparkle:version="14" sparkle:shortVersionString="0.5.14" sparkle:installerArguments="/SILENT" sparkle:edSignature="NR5kn9hQnMoQNvRbiWpg02t8dJLpc6lUS+vt0Yke6vlYUCOpQeveIJSHbElDrzEs9kIVcVHuknqcsXru/pQCAg==" />
+      <pubDate>Mon, 30 Nov 2026 11:53:08 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.5.20</sparkle:shortVersionString>
+      <enclosure url="https://github.com/Hintora/hintora-releases/releases/download/windows-prod-0.5.20/Hintora-Update-0.5.20-win-x64.exe" length="73182728" type="application/octet-stream" sparkle:os="windows" sparkle:version="20" sparkle:shortVersionString="0.5.20" sparkle:installerArguments="/SILENT" sparkle:edSignature="rJqezJmpku70Wky/FoglBofAYhTk+FkLjI8fbmuZSKOyqjSq8JF48ccHTSlz47nTljxZ0AEFnVhfe2v3keYcDA==" />
     </item>
   </channel>
 </rss>
