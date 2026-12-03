@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Hintora</title>
         <item>
-            <title>0.6.1</title>
-            <pubDate>Thu, 03 Dec 2026 15:49:15 +0800</pubDate>
-            <sparkle:version>446</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <title>0.6.2</title>
+            <pubDate>Thu, 03 Dec 2026 22:56:51 +0800</pubDate>
+            <sparkle:version>447</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Hintora/hintora-releases/releases/download/mac-prod-0.6.1/Hintora-446.zip" length="80289138" type="application/octet-stream" sparkle:edSignature="pft9Pj47uM8iqckHZ71x3ApGGZiV1VhrzNXeWUntQqqyMdlIGFq237uNeF5Iyoq7Y0uLGztJKd1fSfwCUg+eCg=="></enclosure>
+            <enclosure url="https://github.com/Hintora/hintora-releases/releases/download/mac-prod-0.6.2/Hintora-447.zip" length="80911277" type="application/octet-stream" sparkle:edSignature="80oWDtoJRI63ZO63Qa9aiRJSCrDXmB1zoAiBsXHR2SFGTjdV5Uwavqstbx+QCKc8EWWNIIGgAl1nubuuNPqbDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QCOhHzdoyGcEb1/yPDBMtEYDmypvuxi6mUa7ISNrvR6hcB7f2ai/K+gpuSqT9EuTmvl10polXaqSp5BF1h3IAg==
+edSignature: xIWqT0JVSCOBWM1oPTmed0HXjFKNcfve9ov7eWRtTsuEfqj0uQ+Rv1dotHOyFDRQss4ggiDBxdRzW0Jnv1qrDg==
 length: 1055
 -->
