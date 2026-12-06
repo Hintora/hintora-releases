@@ -1,6 +1,23 @@
 [
   {
     "channel": "prod",
+    "version": "0.6.4",
+    "build": "452",
+    "display": "0.6.4",
+    "tag": "mac-prod-0.6.4",
+    "message": "Welcome to Hintora.",
+    "installer_url": "https://github.com/Hintora/hintora-releases/releases/download/mac-prod-0.6.4/Hintora-Installer.dmg",
+    "installer_bytes": 92356375,
+    "update_url": "https://github.com/Hintora/hintora-releases/releases/download/mac-prod-0.6.4/Hintora-452.zip",
+    "download_page": "https://hintora.github.io/hintora-releases/mac/prod/",
+    "minimum_macos": "14.0",
+    "source_commit": "44fd4bf20a0b8c9a994d6bfddc8c6f30b15420a7",
+    "published_at": "2026-12-06T17:40:49Z",
+    "signing_mode": "developer-id",
+    "notarized": true
+  },
+  {
+    "channel": "prod",
     "version": "0.6.3",
     "build": "451",
     "display": "0.6.3",
@@ -507,24 +524,6 @@
     "minimum_macos": "14.0",
     "source_commit": "f26916e48514698a7b5726147bae2c96efd40e61",
     "published_at": "2026-11-02T17:13:39Z",
-    "signing_mode": "developer-id",
-    "notarized": true,
-    "phased_rollout_seconds": 28800
-  },
-  {
-    "channel": "prod",
-    "version": "0.5.370",
-    "build": "370",
-    "display": "0.5.370",
-    "tag": "mac-prod-0.5.370",
-    "message": "Welcome to Hintora.",
-    "installer_url": "https://github.com/Hintora/hintora-releases/releases/download/mac-prod-0.5.370/Hintora-Installer.zip",
-    "installer_bytes": 77187104,
-    "update_url": "https://github.com/Hintora/hintora-releases/releases/download/mac-prod-0.5.370/Hintora-370.zip",
-    "download_page": "https://hintora.github.io/hintora-releases/mac/prod/",
-    "minimum_macos": "14.0",
-    "source_commit": "4eaa31593973ddce84629b4c5e8e9b1ae2f25a84",
-    "published_at": "2026-11-02T15:56:21Z",
     "signing_mode": "developer-id",
     "notarized": true,
     "phased_rollout_seconds": 28800
